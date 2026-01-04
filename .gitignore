@@ -1,0 +1,110 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.env/
+.env*/
+.venv/
+ENV/
+
+# ======================
+# Packaging / Build
+# ======================
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ======================
+# PyInstaller
+# ======================
+*.manifest
+*.spec
+
+# ======================
+# Unit Test / Coverage
+# ======================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Type Checkers
+# ======================
+.mypy_cache/
+.pyre/
+.pytype/
+
+# ======================
+# Dependency managers
+# ======================
+.poetry/
+poetry.lock
+Pipfile.lock
+
+# ======================
+# Secrets
+# ======================
+*.env
+.env.local
+.env.dev
+.env.prod
+
+
+# ======================
+# AI Development Kit
+# ======================
+.adk/
